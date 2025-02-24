@@ -13,3 +13,8 @@ Firmware checks are turned off in my local branch (xiao_esp32s3_upstream), so if
 1. python rnodeconf.py --platform ESP32 --product eb --model dd --hwrev 1 --rom COM4
 
 (Swapping out COM4 for the port used on your local device/OS.)
+
+For bluetooth, you will need to enable with rnodeconf or the user button.  Sample commands:
+
+1. python rnodeconf.py --bluetooth-on --bluetooth-pair COM4
+1. python rnodeconf.py --bluetooth-off COM4
