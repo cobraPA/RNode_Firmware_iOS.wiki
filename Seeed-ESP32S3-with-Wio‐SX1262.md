@@ -6,3 +6,8 @@ Hardware supported is:
 
 With dependencies for the main RNode_Firmware repo installed in Arduino IDE, you should be able to build with the target
 > esp32 : XIAO_ESP32S3
+
+Firmware checks are turned off in my local branch (xiao_esp32s3_upstream), so if you get a copy of rnodeconf from the Reticulum branch (ReticulumiOS:xiao_esp32s3_upstream), then you can provision with something like:
+
+1. python rnodeconf.py --platform ESP32 --product eb --model dd --hwrev 1 --rom --eeprom-wipe COM4
+1. python rnodeconf.py --platform ESP32 --product eb --model dd --hwrev 1 --rom COM4
