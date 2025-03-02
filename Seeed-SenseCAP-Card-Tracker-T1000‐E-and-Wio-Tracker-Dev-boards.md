@@ -10,4 +10,4 @@ iOS BLE branch, compatible with current iOS SidebandOS: [ble_nrf52_t1000e_cleanu
 
 I can provide a binary build for this, as others may not be able to build it yet.  Seeed does not seem to have released a boot loader for Arduino IDE and you will need a custom setup for now.  I will try to add more detail, or possibly one will be released.
 
-This branch has the define for the T1000-E hardware enabled in Boards.h, search for 
+This branch has the define for the T1000-E hardware enabled in Boards.h, search for "BOARD_SENSECAP_TRACKER_T1000E", you can also switch to the "BOARD_WIO_TRACK_1110_DEV" for the Wii Tracker Dev board (and possibly the dev kit.)
