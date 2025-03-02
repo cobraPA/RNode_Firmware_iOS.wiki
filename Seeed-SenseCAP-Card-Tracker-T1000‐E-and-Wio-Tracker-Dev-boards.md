@@ -14,7 +14,7 @@ This branch has the define for the T1000-E hardware enabled in Boards.h, search 
 
 Changes:
 * LED flash is modified to make it easy to distinguish from MeshTastic firmware, it will flash a led pattern on first start:
-** 'R' . - . 
-** 'RB' . - .  - . . .  (bluetooth connected)
+* * 'R' . - . 
+* * 'RB' . - .  - . . .  (bluetooth connected)
 
 Know Issues:
