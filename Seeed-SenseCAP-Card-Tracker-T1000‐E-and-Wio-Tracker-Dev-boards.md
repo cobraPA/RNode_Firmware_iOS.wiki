@@ -4,5 +4,10 @@ https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.
 
 https://www.seeedstudio.com/Wio-Tracker-1110-Dev-Board-for-Meshtastic-p-5914.html
 
+### RNode Branch for iOS Sideband
+
 iOS BLE branch, compatible with current iOS SidebandOS: [ble_nrf52_t1000e_cleanup](https://github.com/cobraPA/RNode_Firmware_iOS/tree/ble_nrf52_t1000e_cleanup)
 
+I can provide a binary build for this, as others may not be able to build it yet.  Seeed does not seem to have released a boot loader for Arduino IDE and you will need a custom setup for now.  I will try to add more detail, or possibly one will be released.
+
+This branch has the define for the T1000-E hardware enabled in Boards.h, search for 
