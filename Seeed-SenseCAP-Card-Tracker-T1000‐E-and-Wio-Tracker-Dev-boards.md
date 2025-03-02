@@ -13,6 +13,7 @@ I can provide a binary build for this, as others may not be able to build it yet
 This branch has the define for the T1000-E hardware enabled in Boards.h, search for "BOARD_SENSECAP_TRACKER_T1000E", you can also switch to the "BOARD_WIO_TRACK_1110_DEV" for the Wii Tracker Dev board (and possibly the dev kit.)
 
 Changes:
+* RX/TX transfers moved out of interrupt handler for now.  There was some complication, possibly with INT/SPI interaction, so I moved this testing version to a INT notify (RX/TXDone) and a foreground data handler.
 * LED flash is modified to make it easy to distinguish from MeshTastic firmware, it will flash a led pattern every 4 sec:
 * * 'R' . - . 
 * * 'RB' . - .  - . . .  (bluetooth connected)
